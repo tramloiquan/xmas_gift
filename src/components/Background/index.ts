@@ -1,0 +1,2 @@
+export { ChristmasTree } from './ChristmasTree';
+
